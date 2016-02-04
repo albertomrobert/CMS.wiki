@@ -1,0 +1,6 @@
+**Wordpress **(cms sencillo y estandar)
+Joomla (similar)
+Moodle (plataforma de aprendizaje)
+Owncloud (nube)
+Piwik (datos de visitas y estadisticas de la web)
+Seo Panel (posicionador de buscadores)
